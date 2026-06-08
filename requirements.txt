@@ -1,0 +1,15 @@
+# ── Core web framework ───────────────────────────────────────────────────────
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# ── HTTP client (LLM + ASR + TTS API calls) ──────────────────────────────────
+requests>=2.31.0
+
+# ── Optional: local TTS fallback ─────────────────────────────────────────────
+# pyttsx3>=2.90
+
+# ── Optional: local ASR fallback (replaces AssemblyAI) ───────────────────────
+# faster-whisper>=1.0.0
+
+# ── Optional: production WSGI server ─────────────────────────────────────────
+# gunicorn>=21.2.0
